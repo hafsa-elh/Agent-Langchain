@@ -6,7 +6,7 @@ Ce dossier Repository est lié au cours `Créer des agents IA avec LangChain et 
 
 Explorez la création d'agents IA avec LangChain et LlamaIndex, deux frameworks clés pour développer des applications basées sur des modèles de langage (LLM). Ce cours, destiné aux développeurs et spécialistes en intelligence artificielle, vous guidera à travers l'introduction de ces technologies, l'utilisation des agents (chatbots) avec les LLM, ainsi que l'installation et la configuration de votre environnement de travail. Vous apprendrez notamment à utiliser les RAG (Retrieval-Augmented Generation) et les vector stores pour extraire et formater des données, et à appliquer des techniques d'automatisation pour mettre en œuvre des agents complets. Maîtrisez ces outils pour transformer vos projets IA en solutions innovantes et efficaces.
 
-
+La meilleure façon d'apprendre un langage est de l'utiliser dans la pratique. C'est pourquoi ce cours est intégré à GitHub Codespaces, un environnement de développement instantané « dans le nuage » qui offre toutes les fonctionnalités de votre IDE préféré sans nécessiter de configuration sur une machine locale. Avec Codespaces, vous pouvez vous exercer à partir de n'importe quelle machine, à tout moment, tout en utilisant un outil que vous êtes susceptible de rencontrer sur votre lieu de travail. 
 
 ## Installation
 
